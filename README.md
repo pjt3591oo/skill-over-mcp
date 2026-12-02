@@ -11,7 +11,6 @@ MCP 서버가 Agent Skill을 제공하는 **Skills over MCP** 확장([SEP-2640](
 | `mcp-server.py` | 공식 `mcp` SDK의 `Extension` API로 확장을 직접 구현한 서버 |
 | `mcp-client.py` | 공식 SDK 클라이언트. 목록 조회 후 매니페스트(size, sha256, frontmatter)로 파일을 검증 |
 | `skills/` | 서빙할 skill 폴더 |
-| `posts/skills-over-mcp-intro.md` | 이 실험을 정리한 블로그 글 초안 |
 
 ## 요구 사항
 
@@ -103,7 +102,6 @@ curl -s -X POST $URL "${H[@]}" -H 'Mcp-Method: skills/list' \
 
 ## 클라이언트 연결 시 참고
 
-- Codex(v0.172.0)에서는 `~/.codex/config.toml`에 `[mcp_servers.skills] url = "http://127.0.0.1:8019/mcp"`로 연결됩니다. 다만 `/skills` 메뉴에는 로컬 skill만 나오고, MCP로 제공한 skill은 일반 리소스로만 보입니다.
 - 이 확장을 지원하는 클라이언트는 아직 많지 않습니다. 최신 현황은 [Extension Support Matrix](https://modelcontextprotocol.io/extensions/client-matrix)를 확인하세요.
 
 ## 참고 자료
